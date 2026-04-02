@@ -37,7 +37,7 @@
   },
   "homepage": "https://github.com/gekkoteam/sams_eligibility#readme",
   "dependencies": {
-    "ajv": "^6.7.0",
+    "ajv": "^6.14.0",
     "async": "^2.6.0",
     "aws-sdk": "^2.478.0",
     "aws-xray-sdk": "^2.3.3",
